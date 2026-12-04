@@ -41,13 +41,11 @@ Another strand of my research looks at how neighbourhoods change as local econom
 
 ::: {.home-sidebar}
 ::: {.portrait-card}
-![Illustrated portrait of Nils Braakmann beside the Tyne Bridge at sunset](<Gritty Geordie Sunset Portrait.png>){.homepage-portrait}
-Gritty Geordie Sunset
+![](<Gritty Geordie Sunset Portrait.png>){.homepage-portrait fig-alt="Illustrated portrait of Nils Braakmann beside the Tyne Bridge at sunset"}
 :::
 
 ::: {.portrait-card}
-![Caricature portrait](caricature.jpeg){.homepage-portrait}
-AI-generated caricature
+![](caricature.jpeg){.homepage-portrait fig-alt="Caricature portrait of Nils Braakmann"}
 :::
 :::
 :::
