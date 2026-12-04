@@ -6,7 +6,7 @@ page-layout: full
 
 ::: {.home-layout}
 ::: {.home-feature}
-<img src="Gritty%20Geordie%20Sunset%20Portrait.png" alt="GTA-style portrait of Nils Braakmann wearing sunglasses beside the Tyne Bridge at sunset.">
+<img src="Gritty%20Geordie%20Sunset%20Portrait.png" width="180" style="max-width: min(100%, 180px); height: auto;" alt="GTA-style portrait of Nils Braakmann wearing sunglasses beside the Tyne Bridge at sunset.">
 :::
 
 ::: {.home-copy}
