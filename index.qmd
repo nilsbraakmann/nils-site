@@ -5,10 +5,6 @@ page-layout: full
 ---
 
 ::: {.home-layout}
-::: {.home-feature}
-<img src="Gritty%20Geordie%20Sunset%20Portrait.png" width="180" style="max-width: min(100%, 180px); height: auto;" alt="GTA-style portrait of Nils Braakmann wearing sunglasses beside the Tyne Bridge at sunset.">
-:::
-
 ::: {.home-copy}
 Professor of Economics at Newcastle University, working in empirical microeconomics and applied microeconometrics. My research uses large-scale administrative, survey, and geocoded data to study labour markets, the economics of crime, urban change, health, and related questions in international economics.
 
@@ -45,8 +41,8 @@ Another strand of my research looks at how neighbourhoods change as local econom
 
 ::: {.home-sidebar}
 ::: {.portrait-card}
-![Official portrait](headshot.jpg){.homepage-portrait}
-Official photo
+![Illustrated portrait of Nils Braakmann beside the Tyne Bridge at sunset](<Gritty Geordie Sunset Portrait.png>){.homepage-portrait}
+Gritty Geordie Sunset
 :::
 
 ::: {.portrait-card}
