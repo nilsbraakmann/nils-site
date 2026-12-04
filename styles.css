@@ -11,6 +11,28 @@
   min-width: 0;
 }
 
+.home-feature {
+  flex: 0 0 clamp(160px, 18vw, 280px);
+}
+
+.home-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 1000px) {
+  .home-layout { flex-wrap: wrap; }
+  .home-copy { flex: 1 1 50%; }
+  .home-sidebar { margin-left: auto; }
+}
+
+@media (max-width: 700px) {
+  .home-feature { order: 1; flex: none; width: min(100%, 280px); }
+  .home-sidebar { order: 2; }
+}
+
 .home-copy > :first-child {
   margin-top: 0;
 }
